@@ -1,0 +1,87 @@
+23/4/2026 11:36:06	Este registro contiene información acerca de la operación de importación de esquema en el proyecto 'HEFESTO' del equipo 'MIA' por el usuario 'maya2'.
+23/4/2026 11:36:06	Se inició la importación del esquema de la base de datos.
+23/4/2026 11:36:36	Recopilando credenciales de la base de datos
+23/4/2026 11:36:36	Recopilando opciones de base de datos
+23/4/2026 11:36:36	Recopilando la opción de configuración de ámbito de la base de datos genérica
+23/4/2026 11:36:37	Recopilando usuarios
+23/4/2026 11:36:37	Recopilando roles
+23/4/2026 11:36:37	Recopilando roles de aplicación
+23/4/2026 11:36:37	Recopilando pertenencias a roles
+23/4/2026 11:36:37	Recopilando grupos de archivos
+23/4/2026 11:36:37	Recopilando catálogos de texto completo
+23/4/2026 11:36:37	Recopilando ensamblados
+23/4/2026 11:36:37	Recopilando certificados
+23/4/2026 11:36:37	Recopilando claves asimétricas
+23/4/2026 11:36:37	Recopilando claves simétricas
+23/4/2026 11:36:37	Recopilando claves simétricas cifradas
+23/4/2026 11:36:37	Recopilando esquemas
+23/4/2026 11:36:37	Recopilando colecciones de esquemas XML
+23/4/2026 11:36:37	Recopilando tipos de datos definidos por el usuario
+23/4/2026 11:36:37	Recopilando tipos definidos por el usuario
+23/4/2026 11:36:37	Recopilando tipos de tabla
+23/4/2026 11:36:37	Recopilando claves únicas para tipos de tabla
+23/4/2026 11:36:37	Recopilando claves principales para tipos de tabla
+23/4/2026 11:36:38	Recopilando índices para tipos de tablas
+23/4/2026 11:36:38	Recopilando restricciones CHECK para tipos de tabla
+23/4/2026 11:36:38	Recopilando restricciones DEFAULT para tipos de tabla
+23/4/2026 11:36:38	Recopilando funciones de partición
+23/4/2026 11:36:38	Recopilando esquemas de partición
+23/4/2026 11:36:38	Recopilando funciones
+23/4/2026 11:36:38	Recopilando funciones cifradas
+23/4/2026 11:36:38	Recopilando agregados
+23/4/2026 11:36:38	Recopilando procedimientos
+23/4/2026 11:36:38	Recopilando procedimientos cifrados
+23/4/2026 11:36:38	Recopilando tablas
+23/4/2026 11:36:40	Recopilando claves principales
+23/4/2026 11:36:41	Recopilando restricciones UNIQUE
+23/4/2026 11:36:42	Recopilando claves externas
+23/4/2026 11:36:42	Recopilando restricciones DEFAULT
+23/4/2026 11:36:42	Recopilando restricciones CHECK
+23/4/2026 11:36:42	Recopilando vistas
+23/4/2026 11:36:42	Recopilando vistas cifradas
+23/4/2026 11:36:42	Recopilando índices
+23/4/2026 11:36:42	Recopilando estadísticas
+23/4/2026 11:36:42	Recopilando listas de palabras irrelevantes de índices de texto completo
+23/4/2026 11:36:42	Recopilando listas de propiedades de búsqueda
+23/4/2026 11:36:45	Recopilando propiedades de búsqueda
+23/4/2026 11:36:45	Recopilando índices de texto completo
+23/4/2026 11:36:45	Recopilando índices de almacenamiento de columnas
+23/4/2026 11:36:45	Recopilando índices espaciales
+23/4/2026 11:36:45	Recopilando índices XML
+23/4/2026 11:36:45	Recolección de índices JSON
+23/4/2026 11:36:45	Recopilando índices XML selectivos
+23/4/2026 11:36:45	Recopilando desencadenadores cifrados
+23/4/2026 11:36:45	Recopilando desencadenadores
+23/4/2026 11:36:45	Recopilando DDL triggers cifrados y de CLR
+23/4/2026 11:36:45	Recopilando DDL triggers
+23/4/2026 11:36:45	Creación de la restricción perimetral en curso
+23/4/2026 11:36:45	Recopilando sinónimos
+23/4/2026 11:36:45	Recopilando valores predeterminados
+23/4/2026 11:36:45	Recopilando enlaces UDDT de restricción de datos
+23/4/2026 11:36:45	Recopilando reglas
+23/4/2026 11:36:45	Recopilando enlaces UDDT de restricción de datos
+23/4/2026 11:36:45	Recopilando tipos de mensaje
+23/4/2026 11:36:45	Recopilando colas
+23/4/2026 11:36:45	Recopilando contratos
+23/4/2026 11:36:45	Recopilando servicios
+23/4/2026 11:36:45	Recopilando notificaciones de eventos
+23/4/2026 11:36:45	Recopilando enlaces de servicio remoto
+23/4/2026 11:36:45	Recopilando prioridades de Broker
+23/4/2026 11:36:45	Recopilando firmas
+23/4/2026 11:36:45	Recopilando opciones de compresión
+23/4/2026 11:36:45	Recopilando tipos de secuencia
+23/4/2026 11:36:45	Recopilando directivas de seguridad
+23/4/2026 11:36:45	Recopilar claves de cifrado de columna
+23/4/2026 11:36:45	Recopilando claves maestras de columna
+23/4/2026 11:36:45	Recopilando orígenes de datos externos
+23/4/2026 11:36:45	Recopilando formatos de archivo externos
+23/4/2026 11:36:45	Recopilando modelos externos
+23/4/2026 11:36:45	Recopilando tablas externas
+23/4/2026 11:36:45	Recopilando opciones de compresión de índice XML
+23/4/2026 11:36:45	Recopilando propiedades extendidas
+23/4/2026 11:36:45	Recopilando ensamblados
+23/4/2026 11:36:46	Buscando elementos duplicados en el proyecto
+23/4/2026 11:36:46	Ha finalizado el procesamiento de los elementos duplicados
+23/4/2026 11:36:46	Finalizó la importación de la base de datos.
+23/4/2026 11:36:46	Se guardó un resumen de la importación en la siguiente ubicación: C:\Users\maya2\Documents\patronesSoftware\Patterns\HEFESTO\HEFESTO\Registros de importación de esquemas\HEFESTO_20260423043606.log
+23/4/2026 11:36:46	Haga clic en Finalizar para continuar...

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HEFESTO/HEFESTO.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
